@@ -1,0 +1,16 @@
+/* Write your CSS here */
+.planet-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.planets-img {
+  width: 300px;
+}
+.name-heading{
+  color: #f8fafc;
+}
+.description-para{
+  color: #f1f5f9;
+}
